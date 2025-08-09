@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+    <div class="calc-box">
+        <h1>Calculator</h1>
+        <input type="text" id="a" placeholder="First number">
+        <input type="text" id="b" placeholder="Second number">
+        <input type="text" id="sym" placeholder="Enter symbol (+, -, *, /)">
+        <button type="button" onclick="varsh()">Calculate</button>
+    </div>
+
+    <script>
+        function varsh() {
+            let num1 = Number(document.getElementById("a").value);
+            let num2 = Number(document.getElementById("b").value);
+            let symbol = document.getElementById("sym").value;
+
+            if (symbol === "+") {
+                console.log(num1 + num2);
+            } 
+            else if (symbol === "-") {
+                console.log(num1 - num2);
+            } 
+            else if (symbol === "*") {
+                console.log(num1 * num2);
+            } 
+            else if (symbol === "/") {
+                console.log(num1 / num2);
+            } 
+            else {
+                console.log("Invalid symbol");
+            }
+        }
+    </script>
+</body>
+</html>
